@@ -1,0 +1,483 @@
+{
+  "nom": "BiblioTech",
+  "zones": [
+    {
+      "codi": "S",
+      "nom": "Silenci",
+      "files": 3,
+      "columnes": 6
+    },
+    {
+      "codi": "G",
+      "nom": "Treball en grup",
+      "files": 2,
+      "columnes": 4
+    }
+  ],
+  "seients": [
+    {
+      "id": "S-A1",
+      "zona": "S",
+      "fila": "A",
+      "columna": 1,
+      "estat": "lliure",
+      "hores_sense_presencia": 0
+    },
+    {
+      "id": "S-A2",
+      "zona": "S",
+      "fila": "A",
+      "columna": 2,
+      "estat": "lliure",
+      "hores_sense_presencia": 0
+    },
+    {
+      "id": "S-A3",
+      "zona": "S",
+      "fila": "A",
+      "columna": 3,
+      "estat": "lliure",
+      "hores_sense_presencia": 0
+    },
+    {
+      "id": "S-A4",
+      "zona": "S",
+      "fila": "A",
+      "columna": 4,
+      "estat": "lliure",
+      "hores_sense_presencia": 0
+    },
+    {
+      "id": "S-A5",
+      "zona": "S",
+      "fila": "A",
+      "columna": 5,
+      "estat": "lliure",
+      "hores_sense_presencia": 0
+    },
+    {
+      "id": "S-A6",
+      "zona": "S",
+      "fila": "A",
+      "columna": 6,
+      "estat": "lliure",
+      "hores_sense_presencia": 0
+    },
+    {
+      "id": "S-B1",
+      "zona": "S",
+      "fila": "B",
+      "columna": 1,
+      "estat": "lliure",
+      "hores_sense_presencia": 0
+    },
+    {
+      "id": "S-B2",
+      "zona": "S",
+      "fila": "B",
+      "columna": 2,
+      "estat": "lliure",
+      "hores_sense_presencia": 0
+    },
+    {
+      "id": "S-B3",
+      "zona": "S",
+      "fila": "B",
+      "columna": 3,
+      "estat": "lliure",
+      "hores_sense_presencia": 0
+    },
+    {
+      "id": "S-B4",
+      "zona": "S",
+      "fila": "B",
+      "columna": 4,
+      "estat": "lliure",
+      "hores_sense_presencia": 0
+    },
+    {
+      "id": "S-B5",
+      "zona": "S",
+      "fila": "B",
+      "columna": 5,
+      "estat": "lliure",
+      "hores_sense_presencia": 0
+    },
+    {
+      "id": "S-B6",
+      "zona": "S",
+      "fila": "B",
+      "columna": 6,
+      "estat": "lliure",
+      "hores_sense_presencia": 0
+    },
+    {
+      "id": "S-C1",
+      "zona": "S",
+      "fila": "C",
+      "columna": 1,
+      "estat": "lliure",
+      "hores_sense_presencia": 0
+    },
+    {
+      "id": "S-C2",
+      "zona": "S",
+      "fila": "C",
+      "columna": 2,
+      "estat": "lliure",
+      "hores_sense_presencia": 0
+    },
+    {
+      "id": "S-C3",
+      "zona": "S",
+      "fila": "C",
+      "columna": 3,
+      "estat": "lliure",
+      "hores_sense_presencia": 0
+    },
+    {
+      "id": "S-C4",
+      "zona": "S",
+      "fila": "C",
+      "columna": 4,
+      "estat": "lliure",
+      "hores_sense_presencia": 0
+    },
+    {
+      "id": "S-C5",
+      "zona": "S",
+      "fila": "C",
+      "columna": 5,
+      "estat": "lliure",
+      "hores_sense_presencia": 0
+    },
+    {
+      "id": "S-C6",
+      "zona": "S",
+      "fila": "C",
+      "columna": 6,
+      "estat": "lliure",
+      "hores_sense_presencia": 0
+    },
+    {
+      "id": "G-A1",
+      "zona": "G",
+      "fila": "A",
+      "columna": 1,
+      "estat": "lliure",
+      "hores_sense_presencia": 0
+    },
+    {
+      "id": "G-A2",
+      "zona": "G",
+      "fila": "A",
+      "columna": 2,
+      "estat": "lliure",
+      "hores_sense_presencia": 0
+    },
+    {
+      "id": "G-A3",
+      "zona": "G",
+      "fila": "A",
+      "columna": 3,
+      "estat": "lliure",
+      "hores_sense_presencia": 0
+    },
+    {
+      "id": "G-A4",
+      "zona": "G",
+      "fila": "A",
+      "columna": 4,
+      "estat": "lliure",
+      "hores_sense_presencia": 0
+    },
+    {
+      "id": "G-B1",
+      "zona": "G",
+      "fila": "B",
+      "columna": 1,
+      "estat": "lliure",
+      "hores_sense_presencia": 0
+    },
+    {
+      "id": "G-B2",
+      "zona": "G",
+      "fila": "B",
+      "columna": 2,
+      "estat": "lliure",
+      "hores_sense_presencia": 0
+    },
+    {
+      "id": "G-B3",
+      "zona": "G",
+      "fila": "B",
+      "columna": 3,
+      "estat": "lliure",
+      "hores_sense_presencia": 0
+    },
+    {
+      "id": "G-B4",
+      "zona": "G",
+      "fila": "B",
+      "columna": 4,
+      "estat": "lliure",
+      "hores_sense_presencia": 0
+    }
+  ],
+  "hora_actual": 8,
+  "dia_actual": 3,
+  "historial": [
+    {
+      "dia": 1,
+      "hora": 8,
+      "ocupacio": 38.5,
+      "zones": {
+        "S": 38.9,
+        "G": 37.5
+      }
+    },
+    {
+      "dia": 1,
+      "hora": 9,
+      "ocupacio": 50.0,
+      "zones": {
+        "S": 50.0,
+        "G": 50.0
+      }
+    },
+    {
+      "dia": 1,
+      "hora": 10,
+      "ocupacio": 80.8,
+      "zones": {
+        "S": 83.3,
+        "G": 75.0
+      }
+    },
+    {
+      "dia": 1,
+      "hora": 11,
+      "ocupacio": 73.1,
+      "zones": {
+        "S": 66.7,
+        "G": 87.5
+      }
+    },
+    {
+      "dia": 1,
+      "hora": 12,
+      "ocupacio": 69.2,
+      "zones": {
+        "S": 77.8,
+        "G": 50.0
+      }
+    },
+    {
+      "dia": 1,
+      "hora": 13,
+      "ocupacio": 26.9,
+      "zones": {
+        "S": 27.8,
+        "G": 25.0
+      }
+    },
+    {
+      "dia": 1,
+      "hora": 14,
+      "ocupacio": 42.3,
+      "zones": {
+        "S": 33.3,
+        "G": 62.5
+      }
+    },
+    {
+      "dia": 1,
+      "hora": 15,
+      "ocupacio": 42.3,
+      "zones": {
+        "S": 44.4,
+        "G": 37.5
+      }
+    },
+    {
+      "dia": 1,
+      "hora": 16,
+      "ocupacio": 88.5,
+      "zones": {
+        "S": 88.9,
+        "G": 87.5
+      }
+    },
+    {
+      "dia": 1,
+      "hora": 17,
+      "ocupacio": 88.5,
+      "zones": {
+        "S": 94.4,
+        "G": 75.0
+      }
+    },
+    {
+      "dia": 1,
+      "hora": 18,
+      "ocupacio": 96.2,
+      "zones": {
+        "S": 94.4,
+        "G": 100.0
+      }
+    },
+    {
+      "dia": 1,
+      "hora": 19,
+      "ocupacio": 61.5,
+      "zones": {
+        "S": 55.6,
+        "G": 75.0
+      }
+    },
+    {
+      "dia": 1,
+      "hora": 20,
+      "ocupacio": 38.5,
+      "zones": {
+        "S": 33.3,
+        "G": 50.0
+      }
+    },
+    {
+      "dia": 1,
+      "hora": 21,
+      "ocupacio": 19.2,
+      "zones": {
+        "S": 16.7,
+        "G": 25.0
+      }
+    },
+    {
+      "dia": 2,
+      "hora": 8,
+      "ocupacio": 30.8,
+      "zones": {
+        "S": 38.9,
+        "G": 12.5
+      }
+    },
+    {
+      "dia": 2,
+      "hora": 9,
+      "ocupacio": 50.0,
+      "zones": {
+        "S": 50.0,
+        "G": 50.0
+      }
+    },
+    {
+      "dia": 2,
+      "hora": 10,
+      "ocupacio": 80.8,
+      "zones": {
+        "S": 77.8,
+        "G": 87.5
+      }
+    },
+    {
+      "dia": 2,
+      "hora": 11,
+      "ocupacio": 84.6,
+      "zones": {
+        "S": 88.9,
+        "G": 75.0
+      }
+    },
+    {
+      "dia": 2,
+      "hora": 12,
+      "ocupacio": 88.5,
+      "zones": {
+        "S": 83.3,
+        "G": 100.0
+      }
+    },
+    {
+      "dia": 2,
+      "hora": 13,
+      "ocupacio": 38.5,
+      "zones": {
+        "S": 38.9,
+        "G": 37.5
+      }
+    },
+    {
+      "dia": 2,
+      "hora": 14,
+      "ocupacio": 42.3,
+      "zones": {
+        "S": 44.4,
+        "G": 37.5
+      }
+    },
+    {
+      "dia": 2,
+      "hora": 15,
+      "ocupacio": 73.1,
+      "zones": {
+        "S": 72.2,
+        "G": 75.0
+      }
+    },
+    {
+      "dia": 2,
+      "hora": 16,
+      "ocupacio": 80.8,
+      "zones": {
+        "S": 72.2,
+        "G": 100.0
+      }
+    },
+    {
+      "dia": 2,
+      "hora": 17,
+      "ocupacio": 88.5,
+      "zones": {
+        "S": 83.3,
+        "G": 100.0
+      }
+    },
+    {
+      "dia": 2,
+      "hora": 18,
+      "ocupacio": 80.8,
+      "zones": {
+        "S": 77.8,
+        "G": 87.5
+      }
+    },
+    {
+      "dia": 2,
+      "hora": 19,
+      "ocupacio": 50.0,
+      "zones": {
+        "S": 55.6,
+        "G": 37.5
+      }
+    },
+    {
+      "dia": 2,
+      "hora": 20,
+      "ocupacio": 30.8,
+      "zones": {
+        "S": 27.8,
+        "G": 37.5
+      }
+    },
+    {
+      "dia": 2,
+      "hora": 21,
+      "ocupacio": 50.0,
+      "zones": {
+        "S": 44.4,
+        "G": 62.5
+      }
+    }
+  ]
+}
