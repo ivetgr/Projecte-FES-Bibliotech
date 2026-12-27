@@ -26,13 +26,28 @@ class TestDades(unittest.TestCase):
         self.assertEqual(b2.seients["G-A1"].estat, "ocupat")
         self.assertEqual(b2.hora_actual, 15)
 
+    def test_l_historial_es_desa_i_es_recupera(self):
+        b = dades.crear_biblioteca_inicial()
+        b.historial.append({"dia": 1, "hora": 8, "ocupacio": 15.4, "zones": {"S": 16.7, "G": 12.5}})
+        dades.desar(b, self.ruta)
+        self.assertEqual(dades.carregar(self.ruta).historial, b.historial)
+        
+    def test_historial_incorrecte_dona_error(self):
+        b = dades.crear_biblioteca_inicial()
+        d = b.a_diccionari()
+        d["historial"] = [{"dia": 1, "hora": 8}]
+        with open(self.ruta, "w") as f:
+            json.dump(d, f)
+        with self.assertRaises(ValueError):
+            dades.carregar(self.ruta)
+
     def test_fitxer_inexistent_dona_error(self):
         with self.assertRaises(ValueError):
             dades.carregar(self.ruta)
 
     def test_json_mal_escrit_dona_error(self):
         with open(self.ruta, "w") as f:
-            f.write('{"nom": "x", ')                 # JSON tallat
+            f.write('{"nom": "x", ')
         with self.assertRaises(ValueError):
             dades.carregar(self.ruta)
 

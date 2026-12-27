@@ -1,10 +1,11 @@
 import random
+from estadistiques import registrar
 
 LIMIT_HORES_SENSE_PRESENCIA = 1
 PROBABILITAT_ARRIBADA_RESERVA = 0.5
 
 # (hora_inici, hora_fi, probabilitat), taula de l'apartat 5.3 de la L2
-TAULA_AFLUENCIA = [(8, 8, 0.2), (9, 9, 0.4), (10, 12, 0.8), (13, 14, 0.45), (15, 15, 0.6), (16, 18, 0.85), (19, 19, 0.55), (20, 21, 0.3)]
+TAULA_AFLUENCIA = [(8, 8, 0.2), (9, 9, 0.4), (10, 12, 0.8), (13, 14, 0.45), (15, 15, 0.6), (16, 18, 0.85), (19, 19, 0.55), (20, 21, 0.3),]
 
 
 def probabilitat_hora(h):
@@ -27,7 +28,7 @@ def caducar_reserves(biblioteca):
 
 
 def simular_hora(biblioteca):
-    """Simula una hora de sensors i avança el rellotge.
+    """Simula una hora de sensors, la registra a l'historial i avança el rellotge.
     Retorna la llista de reserves caducades."""
     p = probabilitat_hora(biblioteca.hora_actual)
     for s in biblioteca.seients.values():
@@ -45,5 +46,18 @@ def simular_hora(biblioteca):
             else:
                 s.hores_sense_presencia += 1
     caducades = caducar_reserves(biblioteca)
+    registrar(biblioteca)            # ocupació d'aquesta hora, abans d'avançar
     biblioteca.avancar_hora()
     return caducades
+
+
+def simular_dia(biblioteca):
+    """Simula hora a hora fins al tancament (21 h). El rellotge acaba a les 8 h
+    del dia següent. Retorna (hores simulades, llista de reserves caducades)."""
+    dia = biblioteca.dia_actual
+    hores = 0
+    caducades = []
+    while biblioteca.dia_actual == dia:
+        caducades += simular_hora(biblioteca)
+        hores += 1
+    return hores, caducades

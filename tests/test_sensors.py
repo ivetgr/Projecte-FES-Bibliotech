@@ -2,7 +2,7 @@ import unittest
 from unittest.mock import patch
 from models import Biblioteca
 from dades import ZONES_INICIALS
-from sensors import caducar_reserves, simular_hora, probabilitat_hora
+from sensors import caducar_reserves, simular_hora, simular_dia, probabilitat_hora
 
 
 class TestSensors(unittest.TestCase):
@@ -36,6 +36,17 @@ class TestSensors(unittest.TestCase):
     def test_simular_avanca_l_hora(self):
         simular_hora(self.b)
         self.assertEqual(self.b.hora_actual, 9)
+
+    def test_simular_hora_ho_registra_a_l_historial(self):
+        simular_hora(self.b)
+        self.assertEqual(len(self.b.historial), 1)
+        self.assertEqual(self.b.historial[0]["hora"], 8) #l'hora simulada, no la següent
+
+    def test_simular_dia_sencer(self):
+        hores, _ = simular_dia(self.b)                       # comença a les 8 h
+        self.assertEqual(hores, 14)                          # de 8 a 21 h
+        self.assertEqual((self.b.dia_actual, self.b.hora_actual), (2, 8))
+        self.assertEqual([r["hora"] for r in self.b.historial], list(range(8, 22)))
 
     def test_hora_fora_d_horari(self):
         with self.assertRaises(ValueError):

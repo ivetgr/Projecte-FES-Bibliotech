@@ -1,7 +1,10 @@
 ESTATS = ("lliure", "reservat", "ocupat")
+CLAUS_REGISTRE = ("dia", "hora", "ocupacio", "zones")   # format d'un registre de l'historial
+
 
 class Seient:
-    def __init__(self, id, zona, fila, columna, estat="lliure", hores_sense_presencia=0):
+    def __init__(self, id, zona, fila, columna, estat="lliure",
+                 hores_sense_presencia=0):
         self.id = id
         self.zona = zona
         self.fila = fila
@@ -21,7 +24,9 @@ class Seient:
 
     @staticmethod
     def des_de_diccionari(d):
-        return Seient(d["id"], d["zona"], d["fila"], d["columna"], d["estat"], d["hores_sense_presencia"])
+        return Seient(d["id"], d["zona"], d["fila"], d["columna"],
+                      d["estat"], d["hores_sense_presencia"])
+
 
 class Biblioteca:
     def __init__(self, nom, zones):
@@ -41,7 +46,7 @@ class Biblioteca:
                     id = f"{z['codi']}-{fila}{columna}"
                     self.seients[id] = Seient(id, z["codi"], fila, columna)
 
-# ---------- Consultes ----------
+    # ---------- Consultes ----------
 
     def buscar_seient(self, id):
         id = id.strip().upper()
@@ -77,6 +82,7 @@ class Biblioteca:
         seient.hores_sense_presencia = 0
 
     # ---------- Mapa ----------
+
     def mapa(self):
         """Retorna el mapa de totes les zones com a text."""
         simbols = {"lliure": "[ ]", "reservat": "[R]", "ocupat": "[X]"}
@@ -134,6 +140,13 @@ class Biblioteca:
             b.seients[s.id] = s
         if set(b.seients) != ids_esperats:
             raise ValueError("Els seients del fitxer no coincideixen amb les zones.")
+        for r in d["historial"]:
+            for clau in CLAUS_REGISTRE:
+                if clau not in r:
+                    raise ValueError("L'historial té registres incorrectes.")
+            for z in d["zones"]:
+                if z["codi"] not in r["zones"]:
+                    raise ValueError("L'historial té registres incorrectes.")
         b.hora_actual = d["hora_actual"]
         b.dia_actual = d["dia_actual"]
         b.historial = d["historial"]
